@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#231419" />
+  <line x1="80" y1="96" x2="1120" y2="96" stroke="#F2B48C" stroke-opacity="0.35" stroke-width="1" />
+  <line x1="80" y1="534" x2="1120" y2="534" stroke="#F2B48C" stroke-opacity="0.35" stroke-width="1" />
+  <text x="80" y="74" fill="#F2B48C" font-family="system-ui, sans-serif" font-size="22" letter-spacing="4">AKOLA · SINCE 2010</text>
+  <text x="80" y="270" fill="#F3ECE4" font-family="Georgia, serif" font-size="88">Skin, read</text>
+  <text x="80" y="366" fill="#F3ECE4" font-family="Georgia, serif" font-size="88">closely, under</text>
+  <text x="80" y="462" fill="#F3ECE4" font-family="Georgia, serif" font-size="88">good light.</text>
+  <text x="80" y="576" fill="#F3ECE4" fill-opacity="0.82" font-family="system-ui, sans-serif" font-size="24">Dr. Agrawal's Advance Skin, Hair And Laser Clinic · Dr. Poonam Agrawal</text>
+</svg>
