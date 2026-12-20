@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
+import { BeforeAfterScreen } from '../components/BeforeAfterScreen'
 import { BeforeFirstVisitScreen } from '../components/BeforeFirstVisitScreen'
 import { CosmeticScreen } from '../components/categories/CosmeticScreen'
 import { HairScreen } from '../components/categories/HairScreen'
@@ -43,6 +44,7 @@ export function HomePage() {
         <SkinScreen />
         <HairScreen />
         <CosmeticScreen />
+        <BeforeAfterScreen />
         <BeforeFirstVisitScreen />
         <VisitScreen />
       </main>
